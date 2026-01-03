@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="particles-js"></div> <!-- Enhanced particle stars and hearts -->
+    <nav>
+        <button onclick="scrollToSection('intro')">Intro</button>
+        <button onclick="scrollToSection('messages')">Messages</button>
+        <button onclick="scrollToSection('gallery')">Gallery</button>
+        <button onclick="scrollToSection('future')">Our Future</button>
+        <button id="musicBtn">🎵 Play Music</button>
+    </nav>
+    
+    <section id="intro" class="section">
+        <h1>Welcome, My Dearest Ankita❤️</h1>
+        <p id="typewriter" class="fade-in">This site is my heart laid bare, just for you and our love...</p>
+        <div class="hearts"></div>
+    </section>
+    
+    <section id="messages" class="section">
+        <h2>Heartfelt Messages from me</h2>
+        <div class="message-container">
+            <p id="currentMessage">Click to start reading...</p>
+            <button id="nextMsgBtn">Next ❤️</button>
+        </div>
+        <div class="love-meter">
+            <label>How much do I love you?</label>
+            <input type="range" min="0" max="100" value="100" id="loveSlider">
+            <span id="loveValue">100%</span>
+        </div>
+    </section>
+    
+    <section id="gallery" class="section">
+        <h2>My Cutiee</h2>
+                            <div class="gallery">
+        <img src="https://uploads.onecompiler.io/449e7xx3w/449e7y34z/her3.jpeg.jpeg" class="gallery-img">
+        <img src="https://uploads.onecompiler.io/449e7xx3w/449e7y34z/her2.jpeg.jpeg" class="gallery-img">
+        <img src="https://uploads.onecompiler.io/449e7xx3w/449e7y34z/her1.jpeg.jpeg" class="gallery-img">
+        <img src="https://uploads.onecompiler.io/449e7xx3w/449e7y34z/WhatsApp%20Image%202026-01-02%20at%2010.33.45%20PM.jpeg" class="gallery-img">
+        <img src="https://uploads.onecompiler.io/449e7xx3w/449e7y34z/WhatsApp%20Image%202026-01-02%20at%2010.33.46%20PM.jpeg" class="gallery-img">
+        <img src="https://uploads.onecompiler.io/449e7xx3w/449e7y34z/her4.jpeg.jpeg" class="gallery-img">
+        <img src="https://uploads.onecompiler.io/449e7xx3w/449e7y34z/WhatsApp%20Image%202026-01-02%20at%2010.33.46%20PM%20(1).jpeg" class="gallery-img">
+        
+
+        </div>
+    </section>
+    
+    <section id="future" class="section">
+        <h2>Our Forever</h2>
+        <p class="fade-in glow">Hand in hand, we'll face every sunrise. You're my dream come true.</p>
+        <button onclick="showSurprise()">A Little Surprise ✨</button>
+        <div id="surprise" class="hidden pulse">I promise to cherish you always... I promise u to never hurt you.be mine forever...
+        
+        
+        
+        Keep Smiling my babee❤️️</div>
+    </section>
+    
+    <audio id="bgMusic" src="romantic-song.mp3" loop></audio>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>
